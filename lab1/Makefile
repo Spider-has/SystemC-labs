@@ -14,8 +14,8 @@ sim: ./src/main.cpp
 	$(CXX) $(CXXFLAGS) ./src/main.cpp ./src/ImpulseGetTest.cpp ./src/ImpulseGen.cpp -o ./out/sim $(LDFLAGS) $(LIBS)
 
 clean:
-	rm -f sim
-
+	rm -f ./out/sim
+	
 wave: $(TARGET)
 	./$(TARGET)
 	gtkwave $(WAVE_FILE)

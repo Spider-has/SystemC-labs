@@ -1,8 +1,8 @@
+// main is defined in systemc.lib
 #include "ImpulseGen.hpp"
 #include "ImpulseGenTest.hpp"
 #include <systemc.h>
 
-// main is defined in systemc.lib
 int sc_main(int argc, char *argv[])
 {
   // create modules
