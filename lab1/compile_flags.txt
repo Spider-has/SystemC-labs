@@ -1,0 +1,4 @@
+-I/usr/local/systemc/include
+-L/usr/local/systemc/lib64
+-lsystemc
+-std=c++17
