@@ -39,6 +39,7 @@ int sc_main(int argc, char *argv[])
   sc_trace(tf, s_impulses, "impulses");
   sc_trace(tf, igen.count_left, "igen.count_left");
   sc_start(20000, SC_NS);
+
   sc_close_vcd_trace_file(tf);
   return 0;
 }
